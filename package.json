@@ -1,0 +1,15 @@
+{
+  "name": "campuswave-radio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CampusWave 107.7 FM - full-stack campus radio monorepo",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "node --watch server/index.js",
+    "client": "npm --prefix client run dev",
+    "install-all": "npm install && npm --prefix server install && npm --prefix client install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  }
+}
